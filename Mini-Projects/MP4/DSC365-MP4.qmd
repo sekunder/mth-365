@@ -1,9 +1,11 @@
 ---
 title: "Mini Project 4: Wrap Up"
 author: "DSC 365: Introduction to Data Science"
-subtitle: "Due December 1 (presentation) and December 4 (report)" 
+subtitle: "Due December 1 (presentation) and December ~~4~~ 11 (report)" 
 date: 2026-11-19
-format: html
+format:
+  html:
+    toc: true
 ---
 
 :::{.callout-note}
@@ -16,8 +18,8 @@ From Mini-Project 2 and Mini-Project 3, you should have received some feedback a
 
 You are submitting **three things**:
 
-1. **Presentation slides in `html` format**, submitted online *before class* on Tuesday, December 1. Presentations will be in class on December 1st and, if needed, continuing on December 3rd.
-2. **Report, in `html` or `pdf` format**, submitted online by end of day on Friday, December 4
+1. **Presentation slides in `html` format**, submitted online *before class* on Tuesday, December 1. Presentations will be in class on **December 1st** and, if needed, continuing on December 3rd.
+2. **Report, in `html` or `pdf` format**, submitted online by end of day on Friday, ~~December 4~~ **December 11**
 3. **Report source code** (`qmd` file)
 
 :::
